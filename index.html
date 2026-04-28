@@ -3,17 +3,71 @@
 <head>
   <meta charset="UTF-8">
   <title>Spicy Münster</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: white;
+    }
+    header {
+      padding: 40px;
+      text-align: center;
+      background: #111;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .menu-item {
+      margin: 10px 0;
+    }
+    button {
+      padding: 12px 25px;
+      margin-top: 20px;
+      border: none;
+      background: #ff4d00;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #ff6600;
+    }
+  </style>
 </head>
-<body style="font-family: Arial; background:#111; color:white; text-align:center; padding:50px;">
 
+<body>
+
+<header>
   <h1>Spicy Münster 🔥</h1>
   <p>Modern Indian Fusion Restaurant</p>
+</header>
 
-  <h3>Reserviere deinen Tisch</h3>
+<div class="section">
+  <h2>🍽 Menü</h2>
+  <div class="menu-item">Chicken Curry – 12,90€</div>
+  <div class="menu-item">Butter Chicken – 13,90€</div>
+  <div class="menu-item">Vegetable Biryani – 10,90€</div>
+  <div class="menu-item">Naan Brot – 3,50€</div>
+</div>
 
-  <button style="padding:12px 24px; margin-top:20px; cursor:pointer;">
-    Tisch reservieren
-  </button>
+<div class="section">
+  <h2>📅 Reservierung</h2>
+  <p>Reserviere deinen Tisch schnell und einfach</p>
+  <button>Tisch reservieren</button>
+</div>
+
+<div class="section">
+  <h2>📱 Bestellen</h2>
+  <p>Bestelle direkt im Restaurant über unseren QR-Code</p>
+  <button>Jetzt bestellen</button>
+</div>
 
 </body>
 </html>
